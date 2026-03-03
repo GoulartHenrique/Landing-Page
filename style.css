@@ -1,0 +1,45 @@
+* {
+  color: white;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  min-height: 100vh;
+}
+section ul {
+  list-style-position: inside;
+  padding: 0;
+}
+
+h1,
+h2 {
+  text-decoration: underline;
+}
+
+img {
+  border-radius: 20px;
+  width: 30%;
+  margin-right: 25px;
+}
+
+div {
+  font-weight: 900;
+}
+
+button {
+  background-color: bisque;
+}
+
+#video-bg {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  z-index: -1; /* Joga o vídeo para trás de tudo */
+  object-fit: cover; /* Garante que o vídeo cubra a tela sem distorcer */
+}
